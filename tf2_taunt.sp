@@ -134,6 +134,7 @@ public Action:ShowMenu(client)
 			AddMenuItem(menu, "31382", "Borrowed Bones [Medic]");
 			AddMenuItem(menu, "31545", "Heartbreaker [Medic]");
 			AddMenuItem(menu, "31630", "Hippocratic Hypocrite [Medic]");
+			AddMenuItem(menu, "31659", "Get Well Soon [Medic]");
 		}	
 		case TFClass_Pyro:
 		{
@@ -172,6 +173,7 @@ public Action:ShowMenu(client)
 			AddMenuItem(menu, "31160", "Texas Truckin [Engineer]");
 			AddMenuItem(menu, "31286", "Texas Twirl 'Em [Engineer]");
 			AddMenuItem(menu, "31520", "Texan Trickshot [Engineer]");
+			AddMenuItem(menu, "31658", "Tex Support [Engineer]");
 		}
 		case TFClass_Heavy:
 		{
@@ -218,6 +220,7 @@ public Action:ShowMenu(client)
 	AddMenuItem(menu, "31518", "Final Score");
 	AddMenuItem(menu, "31521", "Flying Colors");
 	AddMenuItem(menu, "31577", "Critical Fail");
+	AddMenuItem(menu, "31660", "No Sweat!");
 	
 	DisplayMenu(menu, client, 20);
 }
